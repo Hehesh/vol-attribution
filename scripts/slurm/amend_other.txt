@@ -1,0 +1,804 @@
+scripts/run_placebo_blocks.py --variance total --origin-index 0
+scripts/run_placebo_blocks.py --variance total --origin-index 1
+scripts/run_placebo_blocks.py --variance total --origin-index 2
+scripts/run_placebo_blocks.py --variance total --origin-index 3
+scripts/run_placebo_blocks.py --variance total --origin-index 4
+scripts/run_placebo_blocks.py --variance total --origin-index 5
+scripts/run_placebo_blocks.py --variance total --origin-index 6
+scripts/run_placebo_blocks.py --variance total --origin-index 7
+scripts/run_placebo_blocks.py --variance total --origin-index 8
+scripts/run_placebo_blocks.py --variance total --origin-index 9
+scripts/run_placebo_blocks.py --variance total --origin-index 10
+scripts/run_placebo_blocks.py --variance total --origin-index 11
+scripts/run_placebo_blocks.py --variance total --origin-index 12
+scripts/run_placebo_blocks.py --variance total --origin-index 13
+scripts/run_placebo_blocks.py --variance total --origin-index 14
+scripts/run_placebo_blocks.py --variance total --origin-index 15
+scripts/run_placebo_blocks.py --variance total --origin-index 16
+scripts/run_placebo_blocks.py --variance total --origin-index 17
+scripts/run_placebo_blocks.py --variance total --origin-index 18
+scripts/run_placebo_blocks.py --variance total --origin-index 19
+scripts/run_placebo_blocks.py --variance total --origin-index 20
+scripts/run_placebo_blocks.py --variance total --origin-index 21
+scripts/run_placebo_blocks.py --variance total --origin-index 22
+scripts/run_placebo_blocks.py --variance total --origin-index 23
+scripts/run_placebo_blocks.py --variance total --origin-index 24
+scripts/run_placebo_blocks.py --variance total --origin-index 25
+scripts/run_placebo_blocks.py --variance total --origin-index 26
+scripts/run_placebo_blocks.py --variance total --origin-index 27
+scripts/run_placebo_blocks.py --variance total --origin-index 28
+scripts/run_placebo_blocks.py --variance total --origin-index 29
+scripts/run_placebo_blocks.py --variance total --origin-index 30
+scripts/run_placebo_blocks.py --variance total --origin-index 31
+scripts/run_placebo_blocks.py --variance total --origin-index 32
+scripts/run_placebo_blocks.py --variance total --origin-index 33
+scripts/run_placebo_blocks.py --variance total --origin-index 34
+scripts/run_placebo_blocks.py --variance total --origin-index 35
+scripts/run_placebo_blocks.py --variance total --origin-index 36
+scripts/run_placebo_blocks.py --variance total --origin-index 37
+scripts/run_placebo_blocks.py --variance total --origin-index 38
+scripts/run_placebo_blocks.py --variance total --origin-index 39
+scripts/run_placebo_blocks.py --variance total --origin-index 40
+scripts/run_placebo_blocks.py --variance total --origin-index 41
+scripts/run_placebo_blocks.py --variance total --origin-index 42
+scripts/run_placebo_blocks.py --variance total --origin-index 43
+scripts/run_placebo_blocks.py --variance total --origin-index 44
+scripts/run_placebo_blocks.py --variance total --origin-index 45
+scripts/run_placebo_blocks.py --variance total --origin-index 46
+scripts/run_placebo_blocks.py --variance total --origin-index 47
+scripts/run_placebo_blocks.py --variance total --origin-index 48
+scripts/run_placebo_blocks.py --variance total --origin-index 49
+scripts/run_placebo_blocks.py --variance total --origin-index 50
+scripts/run_placebo_blocks.py --variance total --origin-index 51
+scripts/run_placebo_blocks.py --variance total --origin-index 52
+scripts/run_placebo_blocks.py --variance total --origin-index 53
+scripts/run_placebo_blocks.py --variance total --origin-index 54
+scripts/run_placebo_blocks.py --variance total --origin-index 55
+scripts/run_placebo_blocks.py --variance total --origin-index 56
+scripts/run_placebo_blocks.py --variance total --origin-index 57
+scripts/run_placebo_blocks.py --variance total --origin-index 58
+scripts/run_placebo_blocks.py --variance total --origin-index 59
+scripts/run_placebo_blocks.py --variance total --origin-index 60
+scripts/run_placebo_blocks.py --variance total --origin-index 61
+scripts/run_placebo_blocks.py --variance total --origin-index 62
+scripts/run_placebo_blocks.py --variance total --origin-index 63
+scripts/run_placebo_blocks.py --variance total --origin-index 64
+scripts/run_placebo_blocks.py --variance total --origin-index 65
+scripts/run_placebo_blocks.py --variance total --origin-index 66
+scripts/run_placebo_blocks.py --variance total --origin-index 67
+scripts/run_placebo_blocks.py --variance total --origin-index 68
+scripts/run_placebo_blocks.py --variance total --origin-index 69
+scripts/run_placebo_blocks.py --variance total --origin-index 70
+scripts/run_placebo_blocks.py --variance total --origin-index 71
+scripts/run_placebo_blocks.py --variance total --origin-index 72
+scripts/run_placebo_blocks.py --variance total --origin-index 73
+scripts/run_placebo_blocks.py --variance total --origin-index 74
+scripts/run_placebo_blocks.py --variance total --origin-index 75
+scripts/run_placebo_blocks.py --variance total --origin-index 76
+scripts/run_placebo_blocks.py --variance total --origin-index 77
+scripts/run_placebo_blocks.py --variance total --origin-index 78
+scripts/run_placebo_blocks.py --variance total --origin-index 79
+scripts/run_placebo_blocks.py --variance total --origin-index 80
+scripts/run_placebo_blocks.py --variance total --origin-index 81
+scripts/run_placebo_blocks.py --variance total --origin-index 82
+scripts/run_placebo_blocks.py --variance total --origin-index 83
+scripts/run_placebo_blocks.py --variance total --origin-index 84
+scripts/run_placebo_blocks.py --variance total --origin-index 85
+scripts/run_placebo_blocks.py --variance total --origin-index 86
+scripts/run_placebo_blocks.py --variance total --origin-index 87
+scripts/run_placebo_blocks.py --variance total --origin-index 88
+scripts/run_placebo_blocks.py --variance session --origin-index 0
+scripts/run_placebo_blocks.py --variance session --origin-index 1
+scripts/run_placebo_blocks.py --variance session --origin-index 2
+scripts/run_placebo_blocks.py --variance session --origin-index 3
+scripts/run_placebo_blocks.py --variance session --origin-index 4
+scripts/run_placebo_blocks.py --variance session --origin-index 5
+scripts/run_placebo_blocks.py --variance session --origin-index 6
+scripts/run_placebo_blocks.py --variance session --origin-index 7
+scripts/run_placebo_blocks.py --variance session --origin-index 8
+scripts/run_placebo_blocks.py --variance session --origin-index 9
+scripts/run_placebo_blocks.py --variance session --origin-index 10
+scripts/run_placebo_blocks.py --variance session --origin-index 11
+scripts/run_placebo_blocks.py --variance session --origin-index 12
+scripts/run_placebo_blocks.py --variance session --origin-index 13
+scripts/run_placebo_blocks.py --variance session --origin-index 14
+scripts/run_placebo_blocks.py --variance session --origin-index 15
+scripts/run_placebo_blocks.py --variance session --origin-index 16
+scripts/run_placebo_blocks.py --variance session --origin-index 17
+scripts/run_placebo_blocks.py --variance session --origin-index 18
+scripts/run_placebo_blocks.py --variance session --origin-index 19
+scripts/run_placebo_blocks.py --variance session --origin-index 20
+scripts/run_placebo_blocks.py --variance session --origin-index 21
+scripts/run_placebo_blocks.py --variance session --origin-index 22
+scripts/run_placebo_blocks.py --variance session --origin-index 23
+scripts/run_placebo_blocks.py --variance session --origin-index 24
+scripts/run_placebo_blocks.py --variance session --origin-index 25
+scripts/run_placebo_blocks.py --variance session --origin-index 26
+scripts/run_placebo_blocks.py --variance session --origin-index 27
+scripts/run_placebo_blocks.py --variance session --origin-index 28
+scripts/run_placebo_blocks.py --variance session --origin-index 29
+scripts/run_placebo_blocks.py --variance session --origin-index 30
+scripts/run_placebo_blocks.py --variance session --origin-index 31
+scripts/run_placebo_blocks.py --variance session --origin-index 32
+scripts/run_placebo_blocks.py --variance session --origin-index 33
+scripts/run_placebo_blocks.py --variance session --origin-index 34
+scripts/run_placebo_blocks.py --variance session --origin-index 35
+scripts/run_placebo_blocks.py --variance session --origin-index 36
+scripts/run_placebo_blocks.py --variance session --origin-index 37
+scripts/run_placebo_blocks.py --variance session --origin-index 38
+scripts/run_placebo_blocks.py --variance session --origin-index 39
+scripts/run_placebo_blocks.py --variance session --origin-index 40
+scripts/run_placebo_blocks.py --variance session --origin-index 41
+scripts/run_placebo_blocks.py --variance session --origin-index 42
+scripts/run_placebo_blocks.py --variance session --origin-index 43
+scripts/run_placebo_blocks.py --variance session --origin-index 44
+scripts/run_placebo_blocks.py --variance session --origin-index 45
+scripts/run_placebo_blocks.py --variance session --origin-index 46
+scripts/run_placebo_blocks.py --variance session --origin-index 47
+scripts/run_placebo_blocks.py --variance session --origin-index 48
+scripts/run_placebo_blocks.py --variance session --origin-index 49
+scripts/run_placebo_blocks.py --variance session --origin-index 50
+scripts/run_placebo_blocks.py --variance session --origin-index 51
+scripts/run_placebo_blocks.py --variance session --origin-index 52
+scripts/run_placebo_blocks.py --variance session --origin-index 53
+scripts/run_placebo_blocks.py --variance session --origin-index 54
+scripts/run_placebo_blocks.py --variance session --origin-index 55
+scripts/run_placebo_blocks.py --variance session --origin-index 56
+scripts/run_placebo_blocks.py --variance session --origin-index 57
+scripts/run_placebo_blocks.py --variance session --origin-index 58
+scripts/run_placebo_blocks.py --variance session --origin-index 59
+scripts/run_placebo_blocks.py --variance session --origin-index 60
+scripts/run_placebo_blocks.py --variance session --origin-index 61
+scripts/run_placebo_blocks.py --variance session --origin-index 62
+scripts/run_placebo_blocks.py --variance session --origin-index 63
+scripts/run_placebo_blocks.py --variance session --origin-index 64
+scripts/run_placebo_blocks.py --variance session --origin-index 65
+scripts/run_placebo_blocks.py --variance session --origin-index 66
+scripts/run_placebo_blocks.py --variance session --origin-index 67
+scripts/run_placebo_blocks.py --variance session --origin-index 68
+scripts/run_placebo_blocks.py --variance session --origin-index 69
+scripts/run_placebo_blocks.py --variance session --origin-index 70
+scripts/run_placebo_blocks.py --variance session --origin-index 71
+scripts/run_placebo_blocks.py --variance session --origin-index 72
+scripts/run_placebo_blocks.py --variance session --origin-index 73
+scripts/run_placebo_blocks.py --variance session --origin-index 74
+scripts/run_placebo_blocks.py --variance session --origin-index 75
+scripts/run_placebo_blocks.py --variance session --origin-index 76
+scripts/run_placebo_blocks.py --variance session --origin-index 77
+scripts/run_placebo_blocks.py --variance session --origin-index 78
+scripts/run_placebo_blocks.py --variance session --origin-index 79
+scripts/run_placebo_blocks.py --variance session --origin-index 80
+scripts/run_placebo_blocks.py --variance session --origin-index 81
+scripts/run_placebo_blocks.py --variance session --origin-index 82
+scripts/run_placebo_blocks.py --variance session --origin-index 83
+scripts/run_placebo_blocks.py --variance session --origin-index 84
+scripts/run_placebo_blocks.py --variance session --origin-index 85
+scripts/run_placebo_blocks.py --variance session --origin-index 86
+scripts/run_placebo_blocks.py --variance session --origin-index 87
+scripts/run_placebo_blocks.py --variance session --origin-index 88
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 0 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 1 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 2 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 3 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 4 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 5 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 6 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 7 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 8 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 9 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 10 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 11 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 12 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 13 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 14 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 15 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 16 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 17 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 18 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 19 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 20 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 21 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 22 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 23 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 24 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 25 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 26 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 27 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 28 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 29 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 30 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 31 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 32 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 33 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 34 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 35 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 36 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 37 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 38 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 39 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 40 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 41 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 42 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 43 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 44 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 45 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 46 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 47 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 48 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 49 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 50 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 51 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 52 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 53 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 54 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 55 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 56 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 57 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 58 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 59 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 60 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 61 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 62 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 63 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 64 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 65 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 66 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 67 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 68 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 69 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 70 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 71 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 72 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 73 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 74 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 75 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 76 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 77 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 78 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 79 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 80 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 81 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 82 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 83 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 84 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 85 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 86 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 87 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 88 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 89 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 90 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 91 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 92 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 93 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 94 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 95 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 96 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 97 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 98 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 99 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 100 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 101 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 102 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 103 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 104 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 105 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 106 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 107 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 108 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 109 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 110 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 111 --smear
+scripts/run_exp.py --model HAR --tag har --perms 200 --output-dir outputs/amend/exp --origin-index 112 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 0 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 1 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 2 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 3 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 4 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 5 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 6 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 7 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 8 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 9 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 10 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 11 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 12 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 13 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 14 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 15 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 16 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 17 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 18 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 19 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 20 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 21 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 22 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 23 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 24 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 25 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 26 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 27 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 28 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 29 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 30 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 31 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 32 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 33 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 34 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 35 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 36 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 37 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 38 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 39 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 40 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 41 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 42 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 43 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 44 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 45 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 46 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 47 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 48 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 49 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 50 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 51 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 52 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 53 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 54 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 55 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 56 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 57 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 58 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 59 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 60 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 61 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 62 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 63 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 64 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 65 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 66 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 67 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 68 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 69 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 70 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 71 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 72 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 73 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 74 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 75 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 76 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 77 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 78 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 79 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 80 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 81 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 82 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 83 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 84 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 85 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 86 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 87 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 88 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 89 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 90 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 91 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 92 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 93 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 94 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 95 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 96 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 97 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 98 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 99 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 100 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 101 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 102 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 103 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 104 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 105 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 106 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 107 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 108 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 109 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 110 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 111 --smear
+scripts/run_exp.py --model XGBoost --tag xgb --perms 50 --fit-noise --curve-every 2 --output-dir outputs/amend/exp --origin-index 112 --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 0 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 1 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 2 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 3 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 4 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 5 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 6 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 7 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 8 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 9 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 10 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 11 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 12 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 13 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 14 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 15 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 16 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 17 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 18 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 19 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 20 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 21 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 22 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 23 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 24 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 25 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 26 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 27 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 28 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 29 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 30 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 31 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 32 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 33 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 34 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 35 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 36 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 37 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 38 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 39 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 40 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 41 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 42 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 43 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 44 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 45 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 46 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 47 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 48 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 49 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 50 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 51 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 52 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 53 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 54 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 55 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 56 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 57 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 58 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 59 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 60 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 61 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 62 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 63 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 64 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 65 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 66 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 67 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 68 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 69 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 70 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 71 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 72 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 73 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 74 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 75 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 76 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 77 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 78 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 79 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 80 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 81 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 82 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 83 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 84 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 85 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 86 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 87 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 88 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 89 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 90 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 91 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 92 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 93 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 94 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 95 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 96 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 97 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 98 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model HAR --perms 100 --rep 99 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 0 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 1 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 2 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 3 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 4 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 5 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 6 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 7 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 8 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 9 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 10 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 11 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 12 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 13 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 14 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 15 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 16 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 17 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 18 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 19 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 20 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 21 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 22 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 23 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 24 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 25 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 26 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 27 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 28 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 29 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 30 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 31 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 32 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 33 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 34 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 35 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 36 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 37 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 38 --out outputs/amend/oracle --smear
+scripts/run_oracle.py --model XGBoost --perms 40 --rep 39 --out outputs/amend/oracle --smear
+scripts/run_audit.py --rep 0 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 1 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 2 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 3 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 4 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 5 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 6 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 7 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 8 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 9 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 10 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 11 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 12 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 13 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 14 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 15 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 16 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 17 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 18 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 19 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 20 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 21 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 22 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 23 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 24 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 25 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 26 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 27 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 28 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 29 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 30 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 31 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 32 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 33 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 34 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 35 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 36 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 37 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 38 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 39 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 40 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 41 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 42 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 43 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 44 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 45 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 46 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 47 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 48 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 49 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 50 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 51 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 52 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 53 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 54 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 55 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 56 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 57 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 58 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 59 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 60 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 61 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 62 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 63 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 64 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 65 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 66 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 67 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 68 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 69 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 70 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 71 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 72 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 73 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 74 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 75 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 76 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 77 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 78 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 79 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 80 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 81 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 82 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 83 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 84 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 85 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 86 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 87 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 88 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 89 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 90 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 91 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 92 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 93 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 94 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 95 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 96 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 97 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 98 --out outputs/amend/audit --smear
+scripts/run_audit.py --rep 99 --out outputs/amend/audit --smear
+scripts/run_section11.py --test lengths --rep 0 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 1 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 2 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 3 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 4 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 5 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 6 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 7 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 8 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 9 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 10 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 11 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 12 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 13 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 14 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 15 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 16 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 17 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 18 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 19 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 20 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 21 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 22 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 23 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 24 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 25 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 26 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 27 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 28 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 29 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 30 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 31 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 32 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 33 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 34 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 35 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 36 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 37 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 38 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 39 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 40 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 41 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 42 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 43 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 44 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 45 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 46 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 47 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 48 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 49 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 50 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 51 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 52 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 53 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 54 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 55 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 56 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 57 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 58 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 59 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 60 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 61 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 62 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 63 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 64 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 65 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 66 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 67 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 68 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 69 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 70 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 71 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 72 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 73 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 74 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 75 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 76 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 77 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 78 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 79 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 80 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 81 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 82 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 83 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 84 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 85 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 86 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 87 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 88 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 89 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 90 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 91 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 92 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 93 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 94 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 95 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 96 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 97 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 98 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test lengths --rep 99 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 0 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 1 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 2 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 3 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 4 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 5 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 6 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 7 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 8 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 9 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 10 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 11 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 12 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 13 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 14 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 15 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 16 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 17 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 18 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 19 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 20 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 21 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 22 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 23 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 24 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 25 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 26 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 27 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 28 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 29 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 30 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 31 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 32 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 33 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 34 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 35 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 36 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 37 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 38 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 39 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 40 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 41 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 42 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 43 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 44 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 45 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 46 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 47 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 48 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 49 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 50 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 51 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 52 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 53 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 54 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 55 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 56 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 57 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 58 --out outputs/amend/section11 --smear
+scripts/run_section11.py --test vardecomp --rep 59 --out outputs/amend/section11 --smear

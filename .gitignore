@@ -1,0 +1,62 @@
+# Local tooling and OS
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.python-version
+
+# Data stays local; data/README.md says what goes where
+data/**
+!data/**/
+!data/README.md
+!data/**/.gitkeep
+
+# Private documents and working notes kept on this machine only
+docs/*Thesis_Comments*.pdf
+docs/*memo*.md
+/HSSR-PLAN.md
+/Des-PLAN.md
+archive/misc/resume_command.txt
+thesis-revision/*
+# Run logs (they record local paths)
+outputs/logs/
+
+# LaTeX build artifacts (keep .tex, .bib and the PDF)
+LaTeX/*.aux
+LaTeX/*.log
+LaTeX/*.blg
+LaTeX/*.fls
+LaTeX/*.fdb_latexmk
+LaTeX/*.out
+LaTeX/*.synctex.gz
+LaTeX/*.toc
+LaTeX/Thesis.bbl
+
+# Raw block-experiment files of the weekly extension (about 9 GB)
+outputs/weekly/blocks/
+outputs/weekly/blocks_slim/
+
+# Copyrighted papers supplied by the author; never committed
+docs/literature/
+
+# Raw files of the amended (corrected-forecast) block experiments
+outputs/amend/**/blocks/
+outputs/amend/**/blocks_slim/
+outputs/amend/exp/
+
+# Kept locally, not published
+LaTeX/
+archive/
+docs/
+Thesis.code-workspace
+
+# Superseded proof-of-concept outputs and run logs, kept locally
+outputs/shapley/
+outputs/logs/
+outputs/RESULTS_MANIFEST.md
+outputs/poc_report.md
+/outputs/tables/*.csv
+/outputs/tables/*.html
+/outputs/figures/*.png
+scripts/build_thesis_sections.py

@@ -1,0 +1,88 @@
+# SPY 5-minute data pipeline configuration.
+#
+# Raw input:
+#   Place the HF Data Library clean 5-minute SPY parquet at
+#   data/raw/SPY_clean_5min.parquet before running scripts/run_data_pipeline.py.
+#
+# Weekly / implied-volatility extension (sections `implied` and `weekly`):
+#   data/raw/VIX9D_History.csv, data/raw/VIX_History.csv and the yearly SPY option files are read by
+#   scripts/run_options_coverage.py and scripts/build_weekly_data.py. The sections above them drive the
+#   original daily pipeline and are unchanged.
+
+sample:
+  start_date: "2003-09-22"
+  end_date: "2022-03-04"
+
+sources:
+  documentation_url: "https://hfdatalibrary.com/pages/docs"
+  data_dictionary_url: "https://hfdatalibrary.com/pages/dictionary"
+  ticker: "SPY"
+  allowed_source: "pitrading"
+
+paths:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  metadata_dir: "data/metadata"
+  logs_dir: "outputs/logs"
+  tables_dir: "outputs/tables"
+  figures_dir: "outputs/figures"
+
+files:
+  intraday_parquet: "SPY_clean_5min.parquet"
+  interim_dataset: "aligned_daily_features.csv"
+  processed_dataset: "daily_volatility_dataset.csv"
+  source_metadata: "source_metadata.json"
+  validation_report: "validation_report.json"
+  exclusions_transformations: "exclusions_and_transformations.json"
+  collection_log: "data_collection.log"
+  summary_statistics_csv: "summary_statistics.csv"
+  summary_statistics_html: "summary_statistics.html"
+  correlation_matrix_csv: "correlation_matrix.csv"
+  realized_volatility_timeseries_figure: "realized_volatility_timeseries.png"
+  daily_return_rv_scatter_figure: "daily_return_rv_scatter.png"
+  absolute_return_rv_scatter_figure: "absolute_return_rv_scatter.png"
+  correlation_matrix_figure: "correlation_matrix.png"
+
+implied:
+  # Cboe daily history files (DATE mm/dd/yyyy, OHLC). Only CLOSE is used.
+  # VIX9D is close-only (flat OHLC) for 2011-2013. Provenance: docs/DATA_PROVENANCE.md.
+  vix9d_file: "VIX9D_History.csv"
+  vix_file: "VIX_History.csv"
+  vix9d_start_date: "2011-01-04"
+  vix9d_close_time_et: "16:15"      # 15 minutes after the SPY close and the option snapshot
+  options_dir: "SPY EOD Options 2010-2023"
+  options_file_pattern: "spy_eod_{year}.parquet"
+  options_first_year: 2010
+  options_last_year: 2023
+  options_quote_time_et: "16:00"
+  # Calendar days to expiry, inclusive. A bucket's value is the mean ATM implied variance over its expiries.
+  dte_buckets:
+    iv7: [5, 9]
+    iv14: [12, 16]
+  # Quotes need bid > 0, ask > bid and (ask - bid) <= max_relative_spread x mid. The strikes used must lie within
+  # max_strike_distance (relative) of the forward.
+  max_strike_distance: 0.02
+  max_relative_spread: 0.5
+  day_count: 365
+
+weekly:
+  start_date: "2011-01-04"          # first VIX9D observation
+  end_date: "2022-03-04"            # last pitrading session
+  long_start_date: "2003-09-22"
+  test_origin_start: "2016-12-30"   # same final period as the daily experiments
+  train_end: "2016-12-31"           # regime game: rows whose target ends by this date are training rows
+  windows: [52, 104, 208]           # weekly equivalents of 250 / 500 / 1000 sessions
+  validation: 52
+  validation_sensitivity: [26, 104]
+  block_weeks: 4
+  context_weeks: 52
+  attribution_start: "2015-01-01"
+
+weekly_files:
+  atm_iv_by_expiry: "spy_atm_iv_by_expiry.csv"          # data/interim
+  daily_variance: "daily_variance_components.csv"       # data/interim
+  daily_implied: "daily_implied_volatility.csv"         # data/processed
+  daily_total_dataset: "daily_volatility_dataset_total.csv"   # data/processed
+  weekly_rows_pattern: "weekly_{sample}_{variance}.csv"       # data/processed
+  metadata: "weekly_source_metadata.json"               # data/metadata

@@ -1,0 +1,13 @@
+scripts/run_layer_b.py --reps 40 --context-blocks 12 --permutations 100 --banzhaf-draws 2000 --tag har_v3 --model HAR --gaps 0.0 0.5 1.0 --episodes 1 2 4 8 --forwards stress mixed --workers 8 --output-dir outputs/amend/layer_b --smear
+scripts/run_layer_b.py --reps 14 --context-blocks 12 --permutations 50 --banzhaf-draws 1000 --tag xgboost_v3 --model XGBoost --gaps 0.0 0.5 1.0 --episodes 1 4 8 --forwards stress mixed --workers 8 --output-dir outputs/amend/layer_b --smear
+scripts/run_layer_b.py --reps 40 --context-blocks 6 --permutations 100 --banzhaf-draws 2000 --tag v1_context6 --model HAR --workers 8 --output-dir outputs/amend/layer_b --smear
+scripts/run_layer_b.py --reps 40 --context-blocks 12 --permutations 100 --banzhaf-draws 2000 --tag v2_context12 --model HAR --workers 8 --output-dir outputs/amend/layer_b --smear
+scripts/run_layer_c.py --model HAR --tag har --start 2012-01-03 --step 1 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model HAR --tag har_block11 --start 2012-01-03 --step 2 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --block-size 11 --horizon 22 --labels tercile --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model HAR --tag har_block44 --start 2012-01-03 --step 1 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --block-size 44 --horizon 22 --labels tercile --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model HAR --tag har_h11 --start 2012-01-03 --step 1 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --block-size 22 --horizon 11 --labels tercile --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model HAR --tag har_h44 --start 2012-01-03 --step 2 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --block-size 22 --horizon 44 --labels tercile --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model HAR --tag har_kmeans --start 2012-01-03 --step 1 --permutations 100 --banzhaf-draws 1000 --subsets 100 --features har --block-size 22 --horizon 22 --labels kmeans --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model XGBoost --tag xgboost --start 2012-01-03 --step 2 --permutations 50 --banzhaf-draws 500 --subsets 60 --features har --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_layer_c.py --model XGBoost --tag xgboost_rich --start 2012-01-03 --step 6 --permutations 50 --banzhaf-draws 500 --subsets 60 --features rich --workers 8 --output-dir outputs/amend/layer_c --smear
+scripts/run_hssr_sim.py --reps 300 --workers 8 --out outputs/amend/hssr --smear

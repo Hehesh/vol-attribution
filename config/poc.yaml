@@ -1,0 +1,16 @@
+# Dates are target dates; each forecast uses the preceding trading day's data.
+data_config: data.yaml
+output_dir: outputs
+validation:
+  start_date: '2018-01-01'
+  end_date: '2019-12-31'
+test:
+  start_date: '2020-01-01'
+  end_date: '2020-12-31'
+attribution_dates: ['2020-01-15', '2020-03-16', '2020-11-16']
+block_size: 22
+xgboost_depths: [2, 4]
+simulation:
+  n: 1500
+  burn_in: 500
+  seed: 42
